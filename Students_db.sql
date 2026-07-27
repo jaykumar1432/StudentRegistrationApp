@@ -1,0 +1,12 @@
+CREATE DATABASE IF NOT EXISTS Studentsdb;
+USE Students_db;
+
+CREATE TABLE IF NOT EXISTS student (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(100) NOT NULL,
+    course VARCHAR(100) NOT NULL,
+    fee DECIMAL(10, 2) NOT NULL
+);
+
+SELECT * 
+FROM student;
